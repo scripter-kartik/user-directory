@@ -79,7 +79,4 @@ Error handling is implemented for:
 - Invalid user IDs
 - Users that do not exist
 
-For example:
 
-```text
-/users/9999
